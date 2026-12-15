@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A geovisualization project examining electric vehicle charging station access across Denver, Colorado.">
+<title>EV Charging Station Access in Denver | Russell Goodpaster</title>
+<style>
+:root{--gold:#2563eb;--ink:#20242a;--muted:#626b75;--paper:#f3f7fc;--line:#dce6f2;--white:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:var(--gold);color:#fff;padding:64px 22px 54px}
+.hero,.wrap{max-width:1120px;margin:auto}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;opacity:.9}
+h1{font-size:clamp(2.1rem,5vw,4rem);line-height:1.08;max-width:850px;margin:.45em 0}
+.subtitle{font-size:1.08rem;opacity:.95}
+main{padding:34px 22px 70px}
+section{margin:0 0 42px}
+h2{font-size:1.55rem;line-height:1.2;margin:0 0 14px}
+h3{font-size:1.05rem;margin:0 0 7px}
+.lead{font-size:1.1rem;max-width:850px;color:#3d454d}
+.meta{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:24px;font-size:.95rem}
+.meta span{border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:6px 12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+figure,.panel{margin:0;background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+figure img{display:block;width:100%;height:auto;background:#fff}
+figcaption,.panel-body{padding:17px 19px}
+figcaption strong{display:block;margin-bottom:5px}
+figcaption p,.panel p{margin:0;color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+.tools span{background:#e8f0fb;border-radius:6px;padding:5px 9px;font-size:.88rem}
+.callout{border-left:4px solid var(--gold);padding:12px 18px;background:#fff;border-radius:0 10px 10px 0}
+.full{grid-column:1/-1}
+.full img{max-height:760px;object-fit:contain}
+footer{background:#20242a;color:#e9edf0;padding:25px 22px}
+footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+a{color:inherit}
+@media(max-width:720px){.grid{grid-template-columns:1fr}header{padding:45px 20px}.full{grid-column:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hero">
+  <div class="eyebrow">Geographic Visualization · UCCS</div>
+  <h1>Electric Vehicle Charging Station Access in Denver, CO</h1>
+  <div class="subtitle">Exploring the geographic distribution of EV charging infrastructure and its relationship to neighborhood income.</div>
+  <div class="meta"><span>Russell Goodpaster</span><span>GES 4070 · UCCS</span><span>Fall 2026</span></div>
+ </div>
+</header>
+<main class="wrap">
+ <section>
+  <h2>Project overview</h2>
+  <p class="lead">This project examines how publicly mapped electric vehicle charging infrastructure is distributed across Denver, Colorado census tracts. The maps and statistical graphics provide geographic and socioeconomic context for considering differences in access to EV charging.</p>
+  <div class="tools"><span>GIS mapping</span><span>Census tract analysis</span><span>Choropleth mapping</span><span>Data visualization</span><span>Exploratory statistics</span></div>
+ </section>
+ <section>
+  <h2>Mapping EV charging access</h2>
+  <div class="grid">
+   <figure><img src="images/ev_charging_station_distribution.png" alt="Map showing EV charging station locations across Denver census tracts"><figcaption><strong>EV charging station distribution</strong><p>Point distribution map showing the locations of electric vehicle charging stations across Denver and providing geographic context for access.</p></figcaption></figure>
+   <figure><img src="images/median_household_income_map.png" alt="Choropleth map of median household income by Denver census tract"><figcaption><strong>Median household income by census tract</strong><p>Choropleth map illustrating geographic variation in median household income across Denver census tracts.</p></figcaption></figure>
+   <figure class="full"><img src="images/income_and_ev_charging_bivariate_map.png" alt="Bivariate choropleth map relating household income and EV charging stations"><figcaption><strong>Spatial relationship between income and EV charging stations</strong><p>Bivariate choropleth map combining neighborhood income and EV charging infrastructure to highlight their spatial relationship.</p></figcaption></figure>
+  </div>
+ </section>
+ <section>
+  <h2>Exploring distributions and relationships</h2>
+  <div class="grid">
+   <figure><img src="images/median_income_histogram.png" alt="Histogram of median household income"><figcaption><strong>Distribution of median household income</strong><p>Histogram showing the distribution of median household income across Denver census tracts.</p></figcaption></figure>
+   <figure><img src="images/ev_charging_stations_histogram.png" alt="Histogram of EV charging stations per census tract"><figcaption><strong>Distribution of EV charging stations</strong><p>Histogram showing the number of EV charging stations per census tract. The poster notes an uneven distribution, with many tracts having few or no stations.</p></figcaption></figure>
+   <figure class="full"><img src="images/correlation_matrix.png" alt="Correlation matrix for income and EV charging infrastructure"><figcaption><strong>Correlation matrix</strong><p>The poster reports a very weak positive correlation between income and EV charging stations (r = 0.065), suggesting that higher-income areas do not necessarily have more charging stations.</p></figcaption></figure>
+  </div>
+ </section>
+ <section>
+  <h2>Data sources</h2>
+  <div class="panel"><div class="panel-body">
+   <ul>
+    <li>U.S. Census Bureau, American Community Survey (ACS), 2024 5-Year Estimates.</li>
+    <li>U.S. Census Bureau, 2024 TIGER/Line Shapefiles: Census Tracts, Colorado.</li>
+    <li>U.S. Department of Energy (DOE), Alternative Fuels Data Center.</li>
+   </ul>
+   <p><strong>Course:</strong> GES 4070 · UCCS · Dr. Fuzhen Yin</p>
+  </div></div>
+ </section>
+ <section>
+  <h2>Original poster</h2>
+  <figure class="full"><img src="images/full_poster.png" alt="Full original Electric Vehicle Charging Station Access in Denver poster"><figcaption><strong>Complete poster</strong><p>Original one-page poster included for reference.</p></figcaption></figure>
+ </section>
+</main>
+<footer><div class="wrap"><span>Russell Goodpaster · UCCS · GES 4070</span><span>Digital Portfolio · Fall 2026</span></div></footer>
+</body>
+</html>
