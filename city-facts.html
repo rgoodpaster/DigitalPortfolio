@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Austin and Cleveland Demographic Analysis | GIS Portfolio</title>
+<style>
+:root{--navy:#14283e;--blue:#477b9e;--light:#f3f6f8;--text:#253342;--muted:#607486}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:var(--text);line-height:1.75}
+header{background:var(--navy);padding:22px 8%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+header a{color:white;text-decoration:none}
+main{max-width:1050px;margin:58px auto;padding:0 25px}
+.eyebrow{color:var(--blue);text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:bold}
+h1,h2,h3{color:var(--navy)}
+h1{font-size:clamp(34px,5vw,48px);line-height:1.2;margin:12px 0}
+h2{font-size:27px;margin-top:48px}
+.lead{font-size:18px;color:var(--muted);max-width:850px}
+.meta{color:var(--muted);font-size:14px;margin:15px 0 32px}
+.summary{background:var(--light);padding:25px 28px;border-radius:9px;margin:30px 0}
+figure{margin:30px 0 42px;border:1px solid #dce4e9;border-radius:9px;padding:16px;background:white}
+figure img{display:block;width:100%;height:auto}
+figcaption{font-size:14px;color:#526575;margin:12px 4px 2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:24px 0}
+.stat{background:var(--light);padding:20px;border-radius:8px}
+.stat strong{display:block;color:var(--navy);font-size:27px}
+.stat span{font-size:14px;color:var(--muted)}
+.tools{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
+.tag{border:1px solid #d5e0e7;border-radius:5px;padding:6px 11px;font-size:13px}
+footer{background:var(--navy);color:white;text-align:center;padding:25px;margin-top:70px;font-size:13px}
+@media(max-width:650px){main{margin:38px auto}figure{padding:9px}}
+</style>
+</head>
+<body>
+<header>
+<a href="index.html">← Return to Portfolio</a>
+<a href="index.html">GIS & Geospatial Visualization</a>
+</header>
+<main>
+<div class="eyebrow">Assignment 02 · Fall 2026</div>
+<h1>Austin and Cleveland Demographic Analysis</h1>
+<p class="lead">A comparative analysis of population change, educational attainment, racial composition, and household income in two U.S. cities.</p>
+<p class="meta">Completed: Fall 2026 · Data period: 2014–2024</p>
+
+<section class="summary">
+<h2 style="margin-top:0">Project Overview</h2>
+<p>This project compares socioeconomic and demographic characteristics in Austin, Texas, and Cleveland, Ohio, using the U.S. Census Bureau's American Community Survey (ACS) 5-Year Estimates. The cities were selected to examine contrasting population trajectories and consider how demographic and socioeconomic patterns provide context for differences in urban development.</p>
+</section>
+
+<h2>Data and Methods</h2>
+<p>Data were obtained from the U.S. Census Bureau's ACS 5-Year Estimates. The data were cleaned, organized, and imported into RStudio. Percentages and population growth rates were calculated in R, and the results were visualized with graphs to support comparison between the two cities.</p>
+<div class="tools">
+<span class="tag">R</span><span class="tag">RStudio</span><span class="tag">U.S. Census Bureau ACS</span><span class="tag">Data cleaning</span><span class="tag">Statistical analysis</span><span class="tag">Data visualization</span>
+</div>
+
+<h2>Population Change, 2014–2024</h2>
+<p>The population comparison reveals contrasting trajectories. Austin's population increased by 8.9%, from 912,798 residents in 2014 to 993,771 in 2024. Cleveland's population declined by 6.2%, from 389,524 to 365,391. Across the period, Austin gained 80,973 residents while Cleveland lost 24,133.</p>
+<div class="grid">
+<div class="stat"><strong>+8.9%</strong><span>Austin population change</span></div>
+<div class="stat"><strong>−6.2%</strong><span>Cleveland population change</span></div>
+<div class="stat"><strong>15.1 points</strong><span>Difference between reported growth rates</span></div>
+</div>
+<figure>
+<img src="images/figure1.jpeg" alt="Line chart showing population change in Austin and Cleveland from 2014 to 2024">
+<figcaption>Figure 1. Population change in Austin and Cleveland, 2014–2024.</figcaption>
+</figure>
+
+<h2>Educational Attainment</h2>
+<p>The education comparison examines attainment among residents aged 25 and over. The report highlights a higher share of Austin residents with a bachelor's degree or higher, while Cleveland has a larger share whose highest attainment is a high school diploma or equivalent. These differences provide additional socioeconomic context for comparing the cities.</p>
+<figure>
+<img src="images/figure2.jpeg" alt="Bar chart comparing educational attainment in Austin and Cleveland">
+<figcaption>Figure 2. Educational attainment among residents aged 25 and over in Austin and Cleveland.</figcaption>
+</figure>
+
+<h2>Racial Composition</h2>
+<p>The racial composition figures compare the distribution of the reported Census race categories in each city. In the report, 54% of Austin residents and 33% of Cleveland residents identify as White alone. The analysis describes Cleveland as having a more diverse racial composition within the categories examined.</p>
+<figure>
+<img src="images/figure3.jpeg" alt="Pie chart showing racial composition in Austin">
+<figcaption>Figure 3. Racial composition of Austin.</figcaption>
+</figure>
+<figure>
+<img src="images/figure4.jpeg" alt="Pie chart showing racial composition in Cleveland">
+<figcaption>Figure 4. Racial composition of Cleveland.</figcaption>
+</figure>
+
+<h2>Household Income</h2>
+<p>The household income distributions show different patterns. Austin has a greater concentration of households in higher income categories, while Cleveland's distribution is described in the report as more evenly spread across the categories. Approximately 20% of Austin households earn $200,000 or more annually, compared with approximately 4% of Cleveland households.</p>
+<figure>
+<img src="images/figure5.jpeg" alt="Bar chart comparing household income distributions in Austin and Cleveland">
+<figcaption>Figure 5. Household income distribution in Austin and Cleveland.</figcaption>
+</figure>
+
+<h2>Conclusion</h2>
+<p>The comparison demonstrates how population change can be examined alongside education, racial composition, and household income. Austin experienced population growth during the period analyzed, while Cleveland experienced a decline. The cities also differed in educational attainment and household income distributions, while the racial composition figures showed differences in the categories reported. Together, these measures provide socioeconomic and demographic context for understanding contrasting urban population trajectories.</p>
+
+<h2>Data Sources and Software</h2>
+<p>U.S. Census Bureau. (2024). <em>American Community Survey 5-Year Estimates.</em> U.S. Department of Commerce. <a href="https://data.census.gov/">data.census.gov</a>.</p>
+<p>Posit Team. (2026). <em>RStudio: Integrated development environment for R</em> (2026.09.0+174).</p>
+<p>R Core Team. (2026). <em>R: A language and environment for statistical computing</em> (Version 4.6.1).</p>
+</main>
+<footer>GIS & Geospatial Visualization Portfolio · University of Colorado Colorado Springs · Fall 2026</footer>
+</body>
+</html>
