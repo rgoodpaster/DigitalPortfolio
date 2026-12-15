@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Great Houses, Shrines, and High Places | Archaeological GIS</title>
+<style>
+:root{--navy:#14283f;--blue:#2f6f9f;--ink:#263445;--muted:#64748b;--paper:#f5f7fa;--line:#dce3eb}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.65;color:var(--ink);background:var(--paper)}
+header{background:linear-gradient(135deg,#14283f,#28577b);color:white;padding:58px 22px}.wrap{max-width:1000px;margin:auto;padding:0 22px}
+.eyebrow{font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85}h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.12;margin:.45rem 0}
+header p{max-width:760px;font-size:1.08rem;color:#e5edf5}.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.meta span{border:1px solid #ffffff66;border-radius:999px;padding:5px 12px;font-size:.88rem}main{padding:34px 0 60px}
+section{background:white;border:1px solid var(--line);border-radius:14px;padding:26px;margin:20px 0;box-shadow:0 4px 16px #14283f0a}
+h2,h3{color:var(--navy)}h2{margin:0 0 12px;font-size:1.45rem}h3{margin-bottom:6px}p{margin:.5rem 0 1rem}
+.tools{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}.tools li{background:#eaf1f7;color:#244d6b;border-radius:6px;padding:6px 10px;font-size:.92rem}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}figure{margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+figure img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain;background:#f1f4f7}figcaption{padding:12px 14px;color:var(--muted);font-size:.9rem}
+footer{color:var(--muted);text-align:center;padding:24px;font-size:.9rem}a{color:var(--blue)}.back{display:inline-block;margin-bottom:14px;text-decoration:none;font-weight:bold}
+</style></head><body>
+<header><div class="wrap"><div class="eyebrow">Archaeological GIS · ANTH 3215</div>
+<h1>Great Houses, Shrines, and High Places</h1>
+<p>A replication project examining visual connectivity across the Chacoan landscape through viewshed, cumulative viewshed, and line-of-sight analyses in ArcGIS Pro.</p>
+<div class="meta"><span>Russell Goodpaster</span><span>December 15, 2025</span><span>ArcGIS Pro</span></div></div></header>
+<main class="wrap"><a class="back" href="index.html">← Back to portfolio</a>
+<section><h2>Project Overview</h2>
+<p>This project replicates key components of the methodology used by Van Dyke and colleagues (2016) to investigate whether Chacoan great houses and shrines were positioned within a visually connected landscape. The analysis focuses on a reduced, publicly accessible dataset in the vicinity of Chaco Canyon, New Mexico. The goal was to test whether similar spatial patterns emerge when the published methods are applied to a smaller study area and dataset, rather than reproduce the original results exactly.</p></section>
+<section><h2>Data and Sources</h2>
+<p>The elevation surface was assembled from USGS 3DEP digital elevation model tiles, mosaiced, projected to NAD 1983 UTM Zone 13N, converted to 32-bit floating point, and clipped to the study area. The final DEM had a nominal 10-meter resolution.</p>
+<p>Site locations were compiled from published information in the Chaco Research Archive. Because original coordinates were not published for all sites, locations were approximated using site centroids identified with Google Earth. The analysis included 16 great houses and shrines.</p>
+<ul class="tools"><li>USGS 3DEP DEM</li><li>Chaco Research Archive</li><li>Google Earth</li><li>ArcGIS Pro</li><li>NAD 1983 UTM Zone 13N</li></ul></section>
+<section><h2>Methods</h2><h3>Individual and cumulative viewsheds</h3>
+<p>Individual viewsheds were generated in ArcGIS Pro using the projected DEM and archaeological sites as observer locations. Observer height was standardized at 5 meters above ground surface, with a refraction coefficient of 1.3 and an outer radius of 40 kilometers. Cell Statistics was then used to sum viewshed rasters and identify areas visible from multiple great houses and shrines.</p>
+<h3>Intervisibility networks</h3><p>Line-of-sight analysis evaluated visibility between site pairs. Connections classified as visible were retained and symbolized as an intervisibility network, allowing comparison of networks with great houses alone and with shrine locations included.</p></section>
+<section><h2>Results and Visualizations</h2>
+<p>Individual viewsheds indicated extensive visibility across portions of the canyon floor and mesa ledges from core great houses. Cumulative viewsheds highlighted overlapping areas of visual coverage. The intervisibility analysis suggested that shrine locations could connect great houses that were otherwise distant or visually obstructed. Comparisons between Early Bonito and Classic–Late Bonito contexts also indicated that later construction contributed to the intervisibility network.</p>
+<div class="gallery"><figure><img src="chaco-images/figure1.png" alt="Chacoan intervisibility project figure 1" loading="lazy"><figcaption>Figure 1. Visual output from the replication project.</figcaption></figure><figure><img src="chaco-images/figure2.jpeg" alt="Chacoan intervisibility project figure 2" loading="lazy"><figcaption>Figure 2. Visual output from the replication project.</figcaption></figure><figure><img src="chaco-images/figure3.jpeg" alt="Chacoan intervisibility project figure 3" loading="lazy"><figcaption>Figure 3. Visual output from the replication project.</figcaption></figure><figure><img src="chaco-images/figure4.jpeg" alt="Chacoan intervisibility project figure 4" loading="lazy"><figcaption>Figure 4. Visual output from the replication project.</figcaption></figure></div></section>
+<section><h2>Discussion and Limitations</h2>
+<p>The replicated analyses broadly support the interpretation of Chaco as an intentionally structured visual landscape. The project used 16 sites in the immediate vicinity of Chaco Canyon, compared with the 229 great houses and shrines included in the larger study by Van Dyke and colleagues (2016). Confidential or unavailable site coordinates required approximate locations, and the analysis relied on a single DEM resolution. These constraints limit direct comparison with the original study, but the project demonstrates how visibility analysis can reveal spatial relationships that are not apparent from proximity alone.</p></section>
+<section><h2>Conclusion</h2><p>This project demonstrates the replicability of archaeological visibility methods using publicly accessible data and ArcGIS Pro. The results reinforce the potential importance of visual connectivity in Chacoan landscape organization. Future work could expand the site dataset, incorporate additional variables, or use least-cost path analysis to investigate movement and communication across the Chacoan world.</p></section>
+<section><h2>Reference</h2><p>Van Dyke, R. M., Bocinsky, R. K., Windes, T. C., &amp; Robinson, T. J. (2016). <em>Great houses, shrines, and high places: Intervisibility in the Chacoan world.</em> The Digital Archaeological Record (tDAR). <a href="https://core.tdar.org/project/406211/great-houses-shrines-and-high-places-intervisibility-in-the-chacoan-world" target="_blank" rel="noopener">Project record</a>.</p></section>
+</main><footer>Archaeological GIS portfolio · Russell Goodpaster</footer></body></html>
