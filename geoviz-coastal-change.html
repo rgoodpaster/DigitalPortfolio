@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapping Coastal Change Along the Miami Coastline | Russell Goodpaster</title>
+<style>
+:root{--navy:#14283f;--blue:#28658a;--pale:#eef4f7;--ink:#263442;--muted:#627383;--line:#d9e2e8}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;line-height:1.65;color:var(--ink);background:#f7f9fa}
+header{background:linear-gradient(120deg,#14283f,#245c7b);color:white;padding:58px 22px}
+.wrap{max-width:1080px;margin:auto;padding:0 22px}
+nav{background:#fff;border-bottom:1px solid var(--line);padding:13px 22px}
+nav .wrap{display:flex;gap:22px;flex-wrap:wrap}nav a{color:var(--navy);text-decoration:none;font-weight:700;font-size:.95rem}
+h1{font-size:clamp(2rem,5vw,3.3rem);line-height:1.12;margin:8px 0 14px;max-width:850px}
+header p{max-width:760px;color:#e2edf3;margin:0;font-size:1.1rem}
+.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:.78rem;font-weight:700;color:#b9d6e6}
+main{padding:36px 0 64px}section{margin:0 0 34px}
+h2{color:var(--navy);font-size:1.55rem;margin:0 0 12px}
+p{margin:0 0 14px}.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.pill{border:1px solid #ffffff55;border-radius:30px;padding:5px 12px;font-size:.88rem;color:#f0f6fa}
+.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:24px;box-shadow:0 4px 18px #18324a0a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+figure{margin:0;background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+figure img{display:block;width:100%;height:auto;background:#edf2f5}
+figcaption{padding:13px 16px;color:var(--muted);font-size:.93rem}
+.statrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:18px}
+.stat{background:var(--pale);border-radius:10px;padding:16px}
+.stat strong{display:block;color:var(--blue);font-size:1.55rem}
+.stat span{font-size:.88rem;color:var(--muted)}
+ul{padding-left:22px;margin:8px 0}
+footer{background:var(--navy);color:#dbe7ee;padding:24px 0;font-size:.9rem}
+a{color:var(--blue)}
+@media(max-width:600px){header{padding:42px 0}.panel{padding:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="kicker">GIS · Remote Sensing · Machine Learning</div>
+<h1>Mapping Coastal Change Along the Miami Coastline</h1>
+<p>Using Random Forest classification of Sentinel-2 imagery to examine shoreline position and coastal land-cover change in Miami-Dade County, Florida, between 2016 and 2022.</p>
+<div class="meta"><span class="pill">Russell Goodpaster</span><span class="pill">GES 3060</span><span class="pill">May 8, 2026</span></div>
+</div></header>
+<nav><div class="wrap"><a href="index.html">Portfolio Home</a><a href="#overview">Overview</a><a href="#methods">Methods</a><a href="#results">Results</a><a href="#figures">Figures</a></div></nav>
+<main class="wrap">
+<section id="overview" class="panel">
+<h2>Project overview</h2>
+<p>The Miami-Dade coastline is a dynamic coastal environment shaped by tides, storms, sediment movement, and human development. This project used multispectral satellite imagery and supervised machine learning to identify shoreline change patterns and evaluate whether erosion or sediment deposition dominated the study area from 2016 to 2022.</p>
+<p>The analysis found that change was spatially variable rather than uniform: localized areas of shoreline retreat and sediment accumulation occurred in different portions of the coastline.</p>
+<div class="statrow">
+<div class="stat"><strong>2016–2022</strong><span>Comparison period</span></div>
+<div class="stat"><strong>10 m</strong><span>Sentinel-2 spatial resolution</span></div>
+<div class="stat"><strong>88%</strong><span>Overall classification accuracy</span></div>
+<div class="stat"><strong>0.82</strong><span>Kappa coefficient (reported)</span></div>
+</div>
+</section>
+<section id="methods" class="panel">
+<h2>Data and methods</h2>
+<p>Sentinel-2 MSI Level-2A imagery was accessed through Google Earth Engine. Annual image composites were created to reduce cloud contamination. The analysis used bands B2, B3, B4, B8, and B11, with true-color and false-color composites supporting visual interpretation.</p>
+<ul>
+<li><strong>Imagery:</strong> Sentinel-2 MSI Level-2A, accessed through Google Earth Engine.</li>
+<li><strong>Spectral analysis:</strong> NDWI calculated from B3 and B8 to help distinguish land and water.</li>
+<li><strong>Classification:</strong> Supervised Random Forest model with 100 decision trees.</li>
+<li><strong>Land-cover classes:</strong> Deep water, shoreline transition zones, dry sand, and urban surfaces.</li>
+<li><strong>Validation:</strong> 70% of samples used for training and 30% reserved for validation.</li>
+<li><strong>Change detection:</strong> Classified 2016 and 2022 rasters compared to identify localized shoreline retreat and deposition.</li>
+</ul>
+</section>
+<section id="results" class="panel">
+<h2>Results and interpretation</h2>
+<p>The classification showed that deep-water and urban areas were comparatively stable, while shoreline transition zones and dry sand displayed visible differences between the two years. Northern portions of the study area showed evidence of shoreline expansion and sediment accumulation. Some southern sections showed increased water presence and shoreline retreat.</p>
+<p>The Random Forest model achieved 88% overall accuracy and a Kappa coefficient of 0.82. The report notes that some confusion remained between shallow water and wet sand in shoreline transition areas because of their spectral similarity.</p>
+</section>
+<section id="figures">
+<h2>Maps and supporting figures</h2>
+<div class="grid">
+<figure><img src="coastal-images/study-area.jpeg" alt="Sentinel-2 study area map along the Miami coastline"><figcaption><strong>Study area.</strong> Sentinel-2 imagery used to frame the Miami-Dade coastal analysis.</figcaption></figure>
+<figure><img src="coastal-images/validation-results.png" alt="Random Forest confusion matrix and classification validation results"><figcaption><strong>Classification validation.</strong> Confusion-matrix output with overall accuracy and Kappa coefficient reported in the project.</figcaption></figure>
+<figure><img src="coastal-images/classified-land-cover.jpeg" alt="Side-by-side Random Forest land-cover classifications for 2016 and 2022"><figcaption><strong>Classified land cover.</strong> Comparison of the Random Forest classification results for 2016 and 2022.</figcaption></figure>
+<figure><img src="coastal-images/shoreline-change.jpeg" alt="Map showing Miami shoreline change between 2016 and 2022"><figcaption><strong>Shoreline change, 2016–2022.</strong> Mapped areas of shoreline change showing localized patterns along the Miami coastline.</figcaption></figure>
+</div>
+</section>
+<section class="panel">
+<h2>Conclusion</h2>
+<p>The project demonstrated how remote sensing and supervised machine learning can support coastal monitoring in a complex, developed shoreline environment. The results did not indicate uniform erosion; instead, they showed a combination of localized erosion and deposition. Classification uncertainty along shoreline transition zones remains an important limitation when interpreting the mapped changes.</p>
+</section>
+<section class="panel">
+<h2>Tools and references</h2>
+<p><strong>Tools:</strong> Google Earth Engine, Sentinel-2 MSI Level-2A imagery, Random Forest classification, NDWI, and ArcGIS Pro.</p>
+<p><strong>Selected references:</strong> Breiman (2001), “Random Forests,” <em>Machine Learning</em>, 45(1), 5–32; McFeeters (1996), “The use of the Normalized Difference Water Index (NDWI) in the delineation of open water features,” <em>International Journal of Remote Sensing</em>, 17(7), 1425–1432.</p>
+</section>
+</main>
+<footer><div class="wrap">Russell Goodpaster · GIS and Archaeology Portfolio</div></footer>
+</body></html>
