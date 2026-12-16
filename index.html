@@ -3,7 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GIS Portfolio</title>
+<meta name="description" content="Russell Goodpaster's geospatial portfolio featuring GIS, archaeology, spatial analysis, and geographic visualization projects.">
+<title>GIS Portfolio | Russell Goodpaster</title>
+
 <style>
 :root {
   --navy: #14283e;
@@ -11,7 +13,11 @@
   --light: #f3f6f8;
   --text: #253342;
 }
-* { box-sizing: border-box; }
+
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -19,6 +25,7 @@ body {
   line-height: 1.7;
   background: white;
 }
+
 header {
   background: var(--navy);
   color: white;
@@ -28,18 +35,26 @@ header {
   align-items: center;
   flex-wrap: wrap;
 }
-header strong { font-size: 19px; }
+
+header strong {
+  font-size: 19px;
+}
+
 nav a {
   color: white;
   text-decoration: none;
   margin-left: 22px;
   font-size: 14px;
 }
-nav a:hover { color: #a9d5ed; }
+
+nav a:hover {
+  color: #a9d5ed;
+}
+
 .hero {
   background:
     linear-gradient(90deg, rgba(12, 31, 49, 0.82), rgba(20, 40, 62, 0.42)),
-    url("pikes peak sunrise.jpg") center 48% / cover no-repeat;
+    url('https://images.unsplash.com/photo-1667438826658-047856db752d?auto=format&fit=crop&w=2000&q=85') center 48% / cover no-repeat;
   color: white;
   padding: 115px 10%;
   min-height: 430px;
@@ -47,38 +62,54 @@ nav a:hover { color: #a9d5ed; }
   flex-direction: column;
   justify-content: center;
 }
+
 .hero h1 {
   font-size: clamp(36px, 6vw, 58px);
   line-height: 1.15;
   max-width: 750px;
   margin: 10px 0;
 }
+
 .hero p {
   max-width: 650px;
   font-size: 18px;
   color: #e0e9ef;
 }
+
 .eyebrow {
   text-transform: uppercase;
   letter-spacing: 3px;
   font-size: 12px;
+  font-weight: bold;
+  color: #477b9e;
+}
+
+.hero .eyebrow {
   color: #a9d5ed;
 }
+
 main {
   max-width: 1100px;
   margin: auto;
   padding: 65px 25px;
 }
+
 h2 {
   color: var(--navy);
   font-size: 30px;
 }
-.intro { max-width: 800px; margin-bottom: 50px; }
+
+.intro {
+  max-width: 800px;
+  margin-bottom: 50px;
+}
+
 .projects {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 22px;
 }
+
 .project {
   border: 1px solid #dce4e9;
   border-radius: 9px;
@@ -86,30 +117,48 @@ h2 {
   background: white;
   transition: transform .2s, box-shadow .2s;
 }
+
 .project:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 25px #14283e15;
 }
+
 .project span {
+  display: block;
   color: var(--blue);
   font-size: 12px;
   font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 1px;
 }
-.project h3 { color: var(--navy); margin-bottom: 8px; }
-.project p { font-size: 14px; color: #596a78; }
+
+.project h3 {
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.project p {
+  font-size: 14px;
+  color: #596a78;
+}
+
 .project a {
   color: var(--blue);
   font-weight: bold;
   text-decoration: none;
 }
+
+.project a:hover {
+  text-decoration: underline;
+}
+
 .skills {
   background: var(--light);
   padding: 35px;
   border-radius: 9px;
   margin-top: 60px;
 }
+
 footer {
   background: var(--navy);
   color: #dce6ed;
@@ -117,17 +166,33 @@ footer {
   padding: 28px;
   font-size: 13px;
 }
+
 @media(max-width:650px) {
-  header { gap: 15px; }
-  nav a { margin: 0 12px 0 0; }
-  .hero { padding: 70px 7%; }
+  header {
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 12px 0 0;
+  }
+
+  .hero {
+    padding: 70px 7%;
+    min-height: 350px;
+  }
+
+  main {
+    padding: 45px 20px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
   <strong>GEOSPATIAL PORTFOLIO</strong>
+
   <nav>
     <a href="#about">About</a>
     <a href="#projects">Projects</a>
@@ -136,7 +201,10 @@ footer {
 </header>
 
 <section class="hero">
+  <div class="eyebrow">GIS · Archaeology · Spatial Research</div>
+
   <h1>Geographic Information Systems & Spatial Analysis</h1>
+
   <p>
     Exploring the relationships between people, places, landscapes
     and environments through geospatial methods and research.
@@ -144,9 +212,12 @@ footer {
 </section>
 
 <main>
+
   <section id="about" class="intro">
     <div class="eyebrow">About Me</div>
+
     <h2>Exploring the World Through GIS</h2>
+
     <p>
       I am an Anthropology student at the University of Colorado
       Colorado Springs with an interest in archaeology, geographic
@@ -155,6 +226,7 @@ footer {
       analytical methods to investigate spatial patterns and
       relationships.
     </p>
+
     <p>
       This portfolio presents selected projects demonstrating my
       experience with geospatial technologies, research design,
@@ -164,49 +236,95 @@ footer {
 
   <section id="projects">
     <div class="eyebrow">Selected Academic Work</div>
+
     <h2>Projects & Coursework</h2>
+
     <div class="projects">
 
+      <!-- RESEARCH PROJECT 01 -->
       <article class="project">
-        <span>Project</span>
         <span>Research Project 01</span>
+
         <h3>Professional Biography</h3>
-        <p>Academic background, professional interests, and goals in GIS and spatial research.</p>
+
+        <p>
+          Academic background, professional interests, and goals
+          in GIS and spatial research.
+        </p>
+
         <a href="bio.html">Explore project →</a>
       </article>
 
+      <!-- RESEARCH PROJECT 02 -->
       <article class="project">
-        <span>Project</span>
         <span>Research Project 02</span>
+
         <h3>Urban Insights and Spatial Analysis</h3>
-        <p>Geographic data exploration and visualization of urban characteristics.</p>
+
+        <p>
+          Geographic data exploration and visualization of
+          urban characteristics.
+        </p>
+
         <a href="city-facts.html">Explore project →</a>
       </article>
 
+      <!-- RESEARCH PROJECT 03 -->
       <article class="project">
-        <span>Project</span>
         <span>Research Project 03</span>
+
         <h3>Great Houses, Shrines, and High Places</h3>
-        <p>archaeological GIS replication project examining visual
-        connectivity among Chacoan great houses and shrines in
-        Chaco Canyon, New Mexico.</p>
+
+        <p>
+          Archaeological GIS replication project examining visual
+          connectivity among Chacoan great houses and shrines in
+          Chaco Canyon, New Mexico.
+        </p>
+
         <a href="chaco-intervisibility.html">Explore project →</a>
       </article>
 
+      <!-- RESEARCH PROJECT 04 -->
       <article class="project">
-        <span>Project</span>
         <span>Research Project 04</span>
+
         <h3>Mapping Coastal Change Along the Miami Coastline</h3>
-        <p>Geographic research communicated through cartographic design and visual storytelling.</p>
+
+        <p>
+          Geographic research communicated through cartographic
+          design and visual storytelling.
+        </p>
+
         <a href="geoviz-coastal-change.html">Explore project →</a>
       </article>
 
+      <!-- RESEARCH PROJECT 05 -->
       <article class="project">
-        <span>Project</span>
         <span>Research Project 05</span>
+
         <h3>Electric Vehicle Charging Access in Denver</h3>
-        <p>Applied spatial analysis, geographic research, and geospatial visualization.</p>
+
+        <p>
+          Applied spatial analysis, geographic research,
+          and geospatial visualization.
+        </p>
+
         <a href="ev-index.html">Explore project →</a>
+      </article>
+
+      <!-- RESEARCH PROJECT 06 -->
+      <article class="project">
+        <span>Research Project 06</span>
+
+        <h3>Chaco Canyon: A Geographic Analysis</h3>
+
+        <p>
+          Geographic analysis of archaeological site distribution,
+          terrain, hydrology, vegetation, least-cost travel routes,
+          path density, and viewsheds in Chaco Canyon.
+        </p>
+
+        <a href="chaco-geographic-analysis.html">Explore project →</a>
       </article>
 
     </div>
@@ -214,17 +332,21 @@ footer {
 
   <section id="skills" class="skills">
     <div class="eyebrow">Technical Interests</div>
+
     <h2>Geospatial Methods & Tools</h2>
+
     <p>
       Geographic Information Systems · Spatial Analysis ·
       Remote Sensing · Digital Cartography · Terrain Analysis ·
       Geographic Data Visualization · Archaeological GIS
     </p>
   </section>
+
 </main>
 
 <footer>
   <p>GIS & Geospatial Visualization Portfolio</p>
+  <p>Russell Goodpaster · UCCS · Fall 2026</p>
 </footer>
 
 </body>
