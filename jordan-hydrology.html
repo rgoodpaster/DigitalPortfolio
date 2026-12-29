@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="A GIS hydrology modeling project reconstructing potential paleo-river networks and lake basins in Jordan during Marine Isotope Stage 5e.">
+<title>Jordan Hydrology | GIS Portfolio</title>
+<style>
+:root {
+  --navy: #14283e;
+  --blue: #477b9e;
+  --light: #f3f6f8;
+  --text: #253342;
+  --muted: #596a78;
+  --border: #dce4e9;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  line-height: 1.7;
+  background: #fff;
+}
+header {
+  background: var(--navy);
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+header strong { font-size: 18px; letter-spacing: .4px; }
+nav { display: flex; gap: 22px; flex-wrap: wrap; }
+nav a, .back-link {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+nav a:hover, .back-link:hover { color: #a9d5ed; }
+.hero {
+  background: linear-gradient(110deg, rgba(12,31,49,.94), rgba(20,40,62,.76));
+  color: white;
+  padding: 78px max(8%, calc((100% - 1100px)/2));
+}
+.eyebrow {
+  color: #a9d5ed;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.hero h1 {
+  max-width: 850px;
+  font-size: clamp(34px, 5vw, 52px);
+  line-height: 1.12;
+  margin: 12px 0;
+}
+.hero p { max-width: 760px; color: #e0e9ef; font-size: 18px; }
+main { max-width: 1100px; margin: auto; padding: 52px 25px 70px; }
+h2 { color: var(--navy); font-size: 29px; line-height: 1.25; margin: 8px 0 16px; }
+h3 { color: var(--navy); margin: 0 0 8px; font-size: 19px; }
+p { margin: 0 0 16px; }
+section { margin-bottom: 54px; }
+.intro { font-size: 17px; max-width: 920px; }
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 28px 0 48px;
+}
+.summary-card {
+  background: var(--light);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+}
+.summary-card p { color: var(--muted); font-size: 14px; margin: 0; }
+figure { margin: 25px 0 0; }
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
+figcaption {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 9px;
+}
+.workflow { max-width: 760px; margin-left: auto; margin-right: auto; }
+.note {
+  background: var(--light);
+  border-left: 4px solid var(--blue);
+  padding: 18px 22px;
+  margin-top: 22px;
+}
+.note p { margin: 0; }
+.footer-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border);
+  padding-top: 25px;
+}
+.footer-nav a {
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: bold;
+}
+.footer-nav a:hover { text-decoration: underline; }
+footer {
+  background: var(--navy);
+  color: #dce6ed;
+  text-align: center;
+  padding: 25px;
+  font-size: 13px;
+}
+@media (max-width: 700px) {
+  header { padding: 18px 6%; }
+  nav { gap: 14px; }
+  .hero { padding: 58px 7%; }
+  main { padding: 40px 20px 55px; }
+  .summary-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header>
+  <strong>RUSSELL GOODPASTER</strong>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Portfolio</a>
+    <a href="bio.html">About</a>
+    <a href="index.html#projects">Projects</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">Research Project 04 · ANTH 3215 · December 2025</div>
+  <h1>Jordan Hydrology: MIS 5e Paleo-Rivers and Lakes</h1>
+  <p>
+    Reconstructing potential river networks and lake basins in Jordan
+    through GIS-based hydrological modeling and comparison with Landsat imagery.
+  </p>
+</section>
+
+<main>
+  <section>
+    <div class="eyebrow" style="color:var(--blue)">Project Overview</div>
+    <h2>Investigating prehistoric water landscapes</h2>
+    <p class="intro">
+      Marine Isotope Stage 5e (MIS 5e), approximately 120,000 years ago,
+      was a relatively warm and humid period in Southwest Asia. This project
+      uses hydrological modeling to explore possible paleo-lake extents and
+      drainage networks under those wetter conditions. The modeled results
+      are considered alongside a present-day Landsat true-color composite
+      to identify landscape features that may help guide future archaeological
+      survey and research.
+    </p>
+    <div class="summary-grid">
+      <div class="summary-card">
+        <h3>Study area</h3>
+        <p>Jordan and the surrounding Southwest Asian landscape represented by the project DEM.</p>
+      </div>
+      <div class="summary-card">
+        <h3>Primary methods</h3>
+        <p>DEM hydrology, flow direction, flow accumulation, basin delineation, and raster classification.</p>
+      </div>
+      <div class="summary-card">
+        <h3>Research focus</h3>
+        <p>Potential freshwater locations and landscape corridors relevant to archaeological survey.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow" style="color:var(--blue)">Methods</div>
+    <h2>Hydrological modeling workflow</h2>
+    <p>
+      A digital elevation model (DEM) provided the topographic basis for the
+      analysis. The DEM was processed with a fill operation to remove local
+      depressions, then used to derive flow direction and flow accumulation.
+      A threshold accumulation value was applied to extract modeled stream
+      channels and paleo-river networks.
+    </p>
+    <p>
+      To explore potential paleo-lake extents, the flow-direction surface was
+      processed to identify closed depressions. Basin polygons were converted
+      to raster and classified into elevation bands representing possible
+      lake-depth or inundation zones. These mapped extents represent
+      topography-based modeling assumptions rather than confirmed ancient
+      shorelines.
+    </p>
+    <figure class="workflow">
+      <img src="images/hydrology-workflow.png" alt="Flowchart showing the DEM hydrology workflow, including Fill, Flow Direction, Flow Accumulation, basin grouping, and stream extraction.">
+      <figcaption>Figure 1. Hydrology modeling workflow for MIS 5e paleo-rivers and lakes.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <div class="eyebrow" style="color:var(--blue)">Results</div>
+    <h2>Modeled paleo-rivers and lake basins</h2>
+    <p>
+      The model produced a network of rivers and streams that follows the
+      topography of the study area. Classified basin areas represent possible
+      maximum inundation zones during MIS 5e. The report describes smaller
+      basins in the north and larger, deeper modeled basins toward the
+      southwest near the Red Sea.
+    </p>
+    <figure>
+      <img src="images/paleo-river-lake-basins.jpg" alt="Map of modeled paleo-river channels and classified paleo-lake basins in the Jordan study region.">
+      <figcaption>Figure 2. Paleo-river network and classified lake-basin areas.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <div class="eyebrow" style="color:var(--blue)">Landsat Comparison</div>
+    <h2>Comparing modeled basins with present-day surface conditions</h2>
+    <p>
+      The Landsat true-color composite provides a present-day visual
+      comparison. Some modeled basin areas overlap modern water bodies,
+      while other modeled extents extend beyond current surface water.
+      This difference is consistent with the project’s aim of exploring
+      a wetter MIS 5e landscape rather than reproducing modern hydrology.
+    </p>
+    <figure>
+      <img src="images/landsat-tcc-comparison.png" alt="Side-by-side comparison of modeled paleo-lake basins and a classified Landsat true-color composite.">
+      <figcaption>Figure 3. Comparison of modeled paleo-lake basins with Landsat true-color imagery and land classification.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <div class="eyebrow" style="color:var(--blue)">Interpretation</div>
+    <h2>Potential implications for archaeological survey</h2>
+    <p>
+      The modeled basin extents and higher shoreline zones may help identify
+      areas for future archaeological investigation. If freshwater resources
+      were available around these basins during wetter intervals, their
+      margins could represent useful survey targets when studying possible
+      occupation and movement across the landscape.
+    </p>
+    <div class="note">
+      <p>
+        <strong>Modeling limitation:</strong> The mapped lake extents are
+        inferred from elevation and basin geometry. They should be treated
+        as potential inundation zones, not as independently verified
+        reconstructions of ancient lake levels or archaeological site locations.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow" style="color:var(--blue)">Data & Technical Details</div>
+    <h2>GIS data</h2>
+    <p>
+      The analysis used a Landsat true-color composite raster and a
+      digital elevation model covering the study region. The report records
+      the DEM as a single-band, 16-bit raster with a cell size of approximately
+      87.49 map units in both the X and Y directions.
+    </p>
+    <p>
+      <strong>Software:</strong> ArcGIS Pro<br>
+      <strong>Course:</strong> ANTH 3215<br>
+      <strong>Report date:</strong> December 5, 2025
+    </p>
+  </section>
+
+  <div class="footer-nav">
+    <a href="index.html#projects">← Back to Research Projects</a>
+    <a href="chaco-intervisibility.html">Next Project: Chaco Intervisibility →</a>
+  </div>
+</main>
+
+<footer>
+  © 2026 Russell Goodpaster | GIS · Archaeology · Geospatial Research
+</footer>
+</body>
+</html>
