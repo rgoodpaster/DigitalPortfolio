@@ -103,13 +103,53 @@ nav a:hover {
 main {
   max-width: 1100px;
   margin: auto;
-  padding: 65px 25px;
+  padding: 55px 25px 65px;
 }
 
-h2 {
-  color: var(--navy);
-  font-size: 30px;
+/* ABOUT ME BANNER */
+
+.about-me {
+  background: var(--light);
+  padding: 30px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  border-bottom: 1px solid #dce4e9;
 }
+
+.about-me-content {
+  max-width: 750px;
+}
+
+.about-me h2 {
+  color: var(--navy);
+  font-size: 26px;
+  margin: 5px 0;
+}
+
+.about-me p {
+  margin: 5px 0 0;
+  color: #596a78;
+}
+
+.about-link {
+  display: inline-block;
+  color: white;
+  background: var(--navy);
+  padding: 12px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  white-space: nowrap;
+  transition: background .2s;
+}
+
+.about-link:hover {
+  background: var(--blue);
+}
+
+/* EXPERIENCE */
 
 .experience {
   display: grid;
@@ -132,38 +172,11 @@ h2 {
   box-shadow: 0 8px 25px #14283e20;
 }
 
-.about-me {
-  background: var(--light);
-  padding: 32px;
-  border-radius: 9px;
-  margin-bottom: 65px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 25px;
-}
+/* RESEARCH PROJECTS */
 
-.about-me h2 {
-  margin: 8px 0;
-}
-
-.about-me p {
-  margin-bottom: 0;
-}
-
-.about-link {
-  display: inline-block;
-  color: white;
-  background: var(--navy);
-  padding: 12px 20px;
-  border-radius: 5px;
-  text-decoration: none;
-  font-weight: bold;
-  white-space: nowrap;
-}
-
-.about-link:hover {
-  background: var(--blue);
+h2 {
+  color: var(--navy);
+  font-size: 30px;
 }
 
 .projects {
@@ -214,6 +227,8 @@ h2 {
   text-decoration: underline;
 }
 
+/* SKILLS */
+
 .skills {
   background: var(--light);
   padding: 35px;
@@ -229,6 +244,8 @@ footer {
   font-size: 13px;
 }
 
+/* MOBILE */
+
 @media(max-width: 700px) {
   header {
     gap: 15px;
@@ -243,6 +260,12 @@ footer {
     min-height: 350px;
   }
 
+  .about-me {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 7%;
+  }
+
   main {
     padding: 45px 20px;
   }
@@ -255,11 +278,6 @@ footer {
   .experience-photo {
     max-height: 500px;
   }
-
-  .about-me {
-    flex-direction: column;
-    align-items: flex-start;
-  }
 }
 </style>
 </head>
@@ -270,12 +288,14 @@ footer {
   <strong>RUSSELL GOODPASTER</strong>
 
   <nav>
-    <a href="#experience">Experience</a>
     <a href="#about">About Me</a>
+    <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
   </nav>
 </header>
+
+<!-- HERO -->
 
 <section class="hero">
   <div class="eyebrow">GIS · Archaeology · Geospatial Research</div>
@@ -297,9 +317,31 @@ footer {
   </div>
 </section>
 
+<!-- ABOUT ME BANNER: LINKS TO BIOGRAPHY -->
+
+<section id="about" class="about-me">
+
+  <div class="about-me-content">
+    <div class="eyebrow">About Me</div>
+
+    <h2>Professional Profile</h2>
+
+    <p>
+      Learn more about my academic background, archaeological experience,
+      technical qualifications and professional goals.
+    </p>
+  </div>
+
+  <a class="about-link" href="bio.html">
+    Read Professional Profile →
+  </a>
+
+</section>
+
 <main>
 
   <!-- EXPERIENCE SECTION -->
+
   <section id="experience" class="experience">
 
     <div class="experience-text">
@@ -337,27 +379,8 @@ footer {
 
   </section>
 
-  <!-- ABOUT ME / PROFESSIONAL BIOGRAPHY LINK -->
-  <section id="about" class="about-me">
-
-    <div>
-      <div class="eyebrow">About Me</div>
-
-      <h2>Professional Profile</h2>
-
-      <p>
-        Learn more about my academic background, archaeological experience,
-        technical qualifications and professional goals.
-      </p>
-    </div>
-
-    <a class="about-link" href="bio.html">
-      Read Professional Profile →
-    </a>
-
-  </section>
-
   <!-- RESEARCH PROJECTS -->
+
   <section id="projects">
 
     <div class="eyebrow">Selected Work</div>
@@ -367,6 +390,7 @@ footer {
     <div class="projects">
 
       <!-- RESEARCH PROJECT 01 -->
+
       <article class="project">
         <span>Research Project 01</span>
 
@@ -381,6 +405,7 @@ footer {
       </article>
 
       <!-- RESEARCH PROJECT 02 -->
+
       <article class="project">
         <span>Research Project 02</span>
 
@@ -395,6 +420,7 @@ footer {
       </article>
 
       <!-- RESEARCH PROJECT 03 -->
+
       <article class="project">
         <span>Research Project 03</span>
 
@@ -409,6 +435,7 @@ footer {
       </article>
 
       <!-- RESEARCH PROJECT 04 -->
+
       <article class="project">
         <span>Research Project 04</span>
 
@@ -424,6 +451,7 @@ footer {
       </article>
 
       <!-- RESEARCH PROJECT 05 -->
+
       <article class="project">
         <span>Research Project 05</span>
 
@@ -442,6 +470,7 @@ footer {
   </section>
 
   <!-- SKILLS -->
+
   <section id="skills" class="skills">
 
     <div class="eyebrow">Technical Interests</div>
@@ -453,15 +482,3 @@ footer {
       Remote Sensing · Digital Cartography · Terrain Analysis ·
       Geographic Data Visualization · Archaeological GIS
     </p>
-
-  </section>
-
-</main>
-
-<footer>
-  <p>GIS & Geospatial Visualization Portfolio</p>
-  <p>Russell Goodpaster</p>
-</footer>
-
-</body>
-</html>
