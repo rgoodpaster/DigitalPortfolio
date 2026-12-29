@@ -81,13 +81,13 @@ nav a:hover {
   letter-spacing: 3px;
   font-size: 12px;
   font-weight: bold;
-  color: #477b9e;
+  color: var(--blue);
 }
 
 .hero .eyebrow {
   color: #a9d5ed;
 }
-  
+
 .photo-credit {
   font-size: 11px;
   color: #e0e9ef;
@@ -96,9 +96,10 @@ nav a:hover {
 }
 
 .photo-credit a {
-  color: #ffffff;
+  color: white;
   text-decoration: underline;
 }
+
 main {
   max-width: 1100px;
   margin: auto;
@@ -110,9 +111,59 @@ h2 {
   font-size: 30px;
 }
 
-.intro {
-  max-width: 800px;
-  margin-bottom: 50px;
+.experience {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 45px;
+  align-items: center;
+  margin-bottom: 65px;
+}
+
+.experience-text p {
+  max-width: 750px;
+}
+
+.experience-photo {
+  width: 100%;
+  max-height: 490px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 10px;
+  box-shadow: 0 8px 25px #14283e20;
+}
+
+.about-me {
+  background: var(--light);
+  padding: 32px;
+  border-radius: 9px;
+  margin-bottom: 65px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.about-me h2 {
+  margin: 8px 0;
+}
+
+.about-me p {
+  margin-bottom: 0;
+}
+
+.about-link {
+  display: inline-block;
+  color: white;
+  background: var(--navy);
+  padding: 12px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.about-link:hover {
+  background: var(--blue);
 }
 
 .projects {
@@ -178,7 +229,7 @@ footer {
   font-size: 13px;
 }
 
-@media(max-width:650px) {
+@media(max-width: 700px) {
   header {
     gap: 15px;
   }
@@ -195,6 +246,20 @@ footer {
   main {
     padding: 45px 20px;
   }
+
+  .experience {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .experience-photo {
+    max-height: 500px;
+  }
+
+  .about-me {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }
 </style>
 </head>
@@ -205,7 +270,8 @@ footer {
   <strong>RUSSELL GOODPASTER</strong>
 
   <nav>
-    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#about">About Me</a>
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
   </nav>
@@ -222,67 +288,87 @@ footer {
   </p>
 
   <div class="photo-credit">
-  Photo by
-  <a href="https://unsplash.com/photos/a-landscape-with-mountains-in-the-back-n4aYPBhi2CQ"
-     target="_blank" rel="noopener">
-    Lori Stevens
-  </a>
-  on Unsplash
-</div>
+    Photo by
+    <a href="https://unsplash.com/photos/a-landscape-with-mountains-in-the-back-n4aYPBhi2CQ"
+       target="_blank" rel="noopener">
+      Lori Stevens
+    </a>
+    on Unsplash
+  </div>
 </section>
 
 <main>
 
-  <section id="about" class="intro">
-    <div class="eyebrow">About Me</div>
+  <!-- EXPERIENCE SECTION -->
+  <section id="experience" class="experience">
 
-    <h2>Exploring the World Through Geospatial Analysis</h2>
+    <div class="experience-text">
+      <div class="eyebrow">Experience</div>
 
-    <p>
-      My work focuses on the intersection of archaeology, geography, and geospatial technology. 
-      I am particularly interested in using Geographic Information Systems (GIS), spatial analysis
-      and remote sensing to investigate landscapes, interpret spatial relationships and better 
-      understand the connections between people and their environments. 
-    </p>
+      <h2>Exploring the World Through Geospatial Analysis</h2>
 
-    <p>
-      My experience includes archaeological fieldwork, geographic data analysis, digital cartography
-      and geospatial visualization. I am continuing to develop my expertise in GIS and spatial research, with 
-      a long-term interest in applying geospatial methods to archaeology, cultural landscapes
-      and environmental analysis.
-    </p>
+      <p>
+        My work focuses on the intersection of archaeology, geography, and geospatial technology.
+        I am particularly interested in using Geographic Information Systems (GIS), spatial analysis
+        and remote sensing to investigate landscapes, interpret spatial relationships and better
+        understand the connections between people and their environments.
+      </p>
 
-    <p>
-      This digital GIS portfolio presents selected research projects demonstrating my
-      experience with geospatial technologies, research design,
-      data analysis and geographic visualization.
-    </p>
+      <p>
+        My experience includes archaeological fieldwork, geographic data analysis, digital cartography
+        and geospatial visualization. I am continuing to develop my expertise in GIS and spatial research, with
+        a long-term interest in applying geospatial methods to archaeology, cultural landscapes
+        and environmental analysis.
+      </p>
+
+      <p>
+        This digital GIS portfolio presents selected research projects demonstrating my
+        experience with geospatial technologies, research design,
+        data analysis and geographic visualization.
+      </p>
+    </div>
+
+    <img
+      class="experience-photo"
+      src="images/mountain-experience.webp"
+      alt="Hiker standing on a rocky mountain summit overlooking an alpine landscape"
+      loading="eager"
+    >
+
   </section>
 
+  <!-- ABOUT ME / PROFESSIONAL BIOGRAPHY LINK -->
+  <section id="about" class="about-me">
+
+    <div>
+      <div class="eyebrow">About Me</div>
+
+      <h2>Professional Profile</h2>
+
+      <p>
+        Learn more about my academic background, archaeological experience,
+        technical qualifications and professional goals.
+      </p>
+    </div>
+
+    <a class="about-link" href="bio.html">
+      Read Professional Profile →
+    </a>
+
+  </section>
+
+  <!-- RESEARCH PROJECTS -->
   <section id="projects">
+
     <div class="eyebrow">Selected Work</div>
 
     <h2>Research Projects</h2>
 
     <div class="projects">
 
-      <!-- Professional Profile -->
+      <!-- RESEARCH PROJECT 01 -->
       <article class="project">
-        <span>Experience</span>
-
-        <h3>Professional Profile</h3>
-
-        <p>
-          Academic background, professional interests, and goals
-          in GIS and spatial research.
-        </p>
-
-        <a href="bio.html">Explore project →</a>
-      </article>
-
-      <!-- RESEARCH PROJECT 02 -->
-      <article class="project">
-        <span>Research Project 02</span>
+        <span>Research Project 01</span>
 
         <h3>Austin and Cleveland Demographic Analysis</h3>
 
@@ -294,9 +380,9 @@ footer {
         <a href="city-facts.html">Explore project →</a>
       </article>
 
-            <!-- RESEARCH PROJECT 03 -->
+      <!-- RESEARCH PROJECT 02 -->
       <article class="project">
-        <span>Research Project 03</span>
+        <span>Research Project 02</span>
 
         <h3>Electric Vehicle Charging Access in Denver</h3>
 
@@ -307,10 +393,10 @@ footer {
 
         <a href="ev-index.html">Explore project →</a>
       </article>
-      
-      <!-- RESEARCH PROJECT 04 -->
+
+      <!-- RESEARCH PROJECT 03 -->
       <article class="project">
-        <span>Research Project 04</span>
+        <span>Research Project 03</span>
 
         <h3>Mapping Coastal Change Along the Miami Coastline</h3>
 
@@ -322,9 +408,9 @@ footer {
         <a href="geoviz-coastal-change.html">Explore project →</a>
       </article>
 
-<!-- RESEARCH PROJECT 05 -->
+      <!-- RESEARCH PROJECT 04 -->
       <article class="project">
-        <span>Research Project 05</span>
+        <span>Research Project 04</span>
 
         <h3>Great Houses, Shrines, and High Places</h3>
 
@@ -337,9 +423,9 @@ footer {
         <a href="chaco-intervisibility.html">Explore project →</a>
       </article>
 
-      <!-- RESEARCH PROJECT 06 -->
+      <!-- RESEARCH PROJECT 05 -->
       <article class="project">
-        <span>Research Project 06</span>
+        <span>Research Project 05</span>
 
         <h3>Chaco Canyon: A Geographic Analysis</h3>
 
@@ -355,7 +441,9 @@ footer {
     </div>
   </section>
 
+  <!-- SKILLS -->
   <section id="skills" class="skills">
+
     <div class="eyebrow">Technical Interests</div>
 
     <h2>Geospatial Methods & Tools</h2>
@@ -365,6 +453,7 @@ footer {
       Remote Sensing · Digital Cartography · Terrain Analysis ·
       Geographic Data Visualization · Archaeological GIS
     </p>
+
   </section>
 
 </main>
